@@ -101,7 +101,7 @@
    Add new questions at the bottom so past days don't change.
    A last group with fewer than five waits until it's full.
    ============================================================ */
-const START = "2026-12-23";
+const START = "2026-12-24";
 const SITE = "danle.danielfoust.com";
 const QUESTIONS = [
   // Day 1
@@ -176,7 +176,7 @@ const number = test > 0 ? test : today();
 const first = ((number - 1) % quizzes) * SIZE;
 const quiz = live.slice(first, first + SIZE);
 
-const KEY = "danle-quiz-v2";
+const KEY = "danle-quiz-v3";
 let games = {};
 try { games = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
 let picks = games[number] || (games[number] = []); // one answer per question
